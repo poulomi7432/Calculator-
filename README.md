@@ -1,7 +1,7 @@
 <html> 
 <head> 
 <title> 
-Calculator by Nikhil Buzz2Day Tech
+Calculator 
  </title> 
  <link rel="stylesheet" href="calccss"> 
  <style>
